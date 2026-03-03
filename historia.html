@@ -1,0 +1,814 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Roboto+Slab:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css" />
+  <title>Línea del tiempo</title>
+</head>
+<body>
+  <!-- RUEDA LATERAL -->
+  <!--<div class="wheel"></div>-->
+
+  <!-- NAV -->
+  <nav class="navbar">
+  <div class="nav-links">
+    <a href="index.html">Inicio</a>
+    <a href="historia.html">Historia</a>
+    <a href="datos.html">Datos</a>
+    <a href="libro.html">Libro</a>
+  </div>
+  <div class="nav-logo">
+    <img src="img/LogoOjosenelterritorio.png" alt="Ojos en el Territorio">
+  </div>
+</nav>
+
+ <h2 class="timeline-title">Línea del tiempo</h2>
+ <p class="subtitulo-lineatiempo">Evolución del conflicto armado colombiano (1996–2004): haz clic en cada botón para conocer los hechos y acontecimientos más relevantes de cada año.</p>
+
+  <!-- Botones de años -->
+  <div class="timeline-buttons">
+    <button onclick="showDetail('1996')">1996</button>
+    <button onclick="showDetail('1997')">1997</button>
+    <button onclick="showDetail('1998')">1998</button>
+    <button onclick="showDetail('1999')">1999</button>
+    <button onclick="showDetail('2000')">2000</button>
+    <button onclick="showDetail('2001')">2001</button>
+    <button onclick="showDetail('2002')">2002</button>
+    <button onclick="showDetail('2003')">2003-2004</button>
+  </div>
+
+  <!-- OVERLAYS DE AÑOS -->
+  <section class="timeline-details">
+
+
+    <!-- === 1996 === -->
+    <div id="1996" class="details">
+      <div class="overlay-header">
+        <h2>1996</h2>
+        <p>Inicio del periodo más conflictivo del conflicto armado.</p>
+        <button class="btn" onclick="hideDetail('1996')">Cerrar</button>
+      </div>
+      <div class="year-blocks">
+        <article class="year-block" style="background-image:url('img/imagen1.jpg')">
+          <div class="block-content">
+            <h3>Conflicto escala</h3>
+            <p>El conflicto escala a niveles inéditos: masacres, desplazamientos y control violento del territorio por parte de guerrillas y paramilitares.</p>
+            <button class="btn small" onclick="openModal('modal1-1996')">Ver más</button>
+          </div>
+        </article>
+        <article class="year-block" style="background-image:url('img/imagen2.jpg')">
+          <div class="block-content">
+            <h3>Asalto militar</h3>
+            <p>Las FARC asaltan la base militar de Las Delicias, Putumayo: retienen a 70 miembros de la Fuerza Pública.</p>
+            <button class="btn small" onclick="openModal('modal2-1996')">Ver más</button>
+          </div>
+        </article>
+        <article class="year-block" style="background-image:url('img/imagen3.jpg')">
+          <div class="block-content">
+            <h3>Proceso 8.000</h3>
+            <p>Comienza el debilitamiento del gobierno Samper, afectado por el escándalo del Proceso 8.000, sin capacidad para negociar con los grupos armados.</p>
+            <button class="btn small" onclick="openModal('modal3-1996')">Ver más</button>
+          </div>
+        </article>
+        
+      </div>
+    </div>
+
+    <!-- === 1997 === -->
+    <div id="1997" class="details">
+      <div class="overlay-header">
+        <h2>1997</h2>
+        <p>Auge paramilitar y nacimiento de las AUC</p>
+        <button class="btn" onclick="hideDetail('1997')">Cerrar</button>
+      </div>
+      <div class="year-blocks">
+        <article class="year-block" style="background-image:url('img/imagen1.1.jpg')">
+          <div class="block-content">
+            <h3>Convivir</h3>
+            <p>Se consolidan las Convivir (cooperativas de seguridad privada) que luego se transforman en grupos paramilitares clandestinos.</p>
+            <button class="btn small" onclick="openModal('modal1-1997')">Ver más</button>
+          </div>
+        </article>
+        <article class="year-block" style="background-image:url('img/imagen1.2.jpg')">
+          <div class="block-content">
+            <h3>AUC</h3>
+            <p>Se funda oficialmente las Autodefensas Unidas de Colombia (AUC), que agrupan nueve organizaciones paramilitares con ambición política nacional.</p>
+            <button class="btn small" onclick="openModal('modal2-1997')">Ver más</button>
+          </div>
+        </article>
+        <article class="year-block" style="background-image:url('img/imagen1.3.jpg')">
+          <div class="block-content">
+            <h3>Alianzas</h3>
+            <p>Masacres como Mapiripán (Meta) y El Aro (Antioquia) revelan vínculos entre Ejército y paramilitares.</p>
+            <button class="btn small" onclick="openModal('modal3-1997')">Ver más</button>
+          </div>
+        </article>
+        <article class="year-block" style="background-image:url('img/imagen1.4.jpg')">
+          <div class="block-content">
+            <h3>Desplazamientos</h3>
+            <p>Comienzan los desplazamientos masivos, Colombia se convierte en el segundo país con más desplazados del mundo.</p>
+            <button class="btn small" onclick="openModal('modal4-1997')">Ver más</button>
+          </div>
+        </article>
+        <article class="year-block" style="background-image:url('img/imagen1.5.jpg')">
+          <div class="block-content">
+            <h3>Uraba</h3>
+            <p>Paramilitares consolidan su presencia en Urabá con apoyo local, eliminando la resistencia guerrillera y reconfigurando el poder político regional.</p>
+            <button class="btn small" onclick="openModal('modal5-1997')">Ver más</button>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <!-- 1998 -->
+    <div id="1998" class="details">
+      <div class="overlay-header">
+        <h2>1998</h2>
+        <p>Pastrana llega a la presidencia e inicia diálogos con las FARC</p>
+        <button class="btn" onclick="hideDetail('1998')">Cerrar</button>
+      </div>
+      <div class="year-blocks">
+        <article class="year-block" style="background-image:url('img/imagen2.1.jpg')">
+          <div class="block-content">
+            <h3>El Caguán</h3>
+            <p>Se despeja el Caguán (Caquetá) para instalar una zona desmilitarizada como escenario de diálogo.</p>
+            <button class="btn small" onclick="openModal('modal1-1998')">Ver más</button>
+          </div>
+        </article>
+        <article class="year-block" style="background-image:url('img/imagen2.2.jpg')">
+          <div class="block-content">
+            <h3>Las FARC</h3>
+            <p>Las FARC fortalecen su control en el sur del país, intensifican el secuestro y sabotaje a infraestructura.</p>
+            <button class="btn small" onclick="openModal('modal2-1998')">Ver más</button>
+          </div>
+        </article>
+        <article class="year-block" style="background-image:url('img/imagen2.3.jpg')">
+          <div class="block-content">
+            <h3>Las AUC</h3>
+            <p>Las AUC lanzan una ofensiva nacional con masacres en Meta y Barrancabermeja.</p>
+            <button class="btn small" onclick="openModal('modal3-1998')">Ver más</button>
+          </div>
+        </article>
+        <article class="year-block" style="background-image:url('img/imagen2.4.jpg')">
+          <div class="block-content">
+            <h3>Milicias guerrilleras</h3>
+            <p>Comienza la urbanización del conflicto: los paramilitares ingresan a barrios con milicias guerrilleras.</p>
+            <button class="btn small" onclick="openModal('modal4-1998')">Ver más</button>
+          </div>
+        </article>
+        <article class="year-block" style="background-image:url('img/imagen2.5.jpg')">
+          <div class="block-content">
+            <h3>Debilitamiento del ELN</h3>
+            <p>El ELN sufre debilitamiento en el norte del país frente al avance paramilitar.</p>
+            <button class="btn small" onclick="openModal('modal5-1998')">Ver más</button>
+          </div>
+        </article>
+      </div>
+    </div>
+    <div id="1999" class="details">
+  <div class="overlay-header">
+    <h2>1999</h2>
+    <p>Crisis en el proceso del Caguán y fortalecimiento militar del Estado</p>
+    <button class="btn" onclick="hideDetail('1999')">Cerrar</button>
+  </div>
+  <div class="year-blocks">
+    <article class="year-block" style="background-image:url('img/imagen3.1.jpg')">
+      <div class="block-content">
+        <h3>Plan Colombia </h3>
+        <p>Inicia el Plan Colombia, que prioriza la estrategia militar contra el narcotráfico y la guerrilla.</p>
+        <button class="btn small" onclick="openModal('modal1-1999')">Ver más</button>
+      </div>
+    </article>
+    <article class="year-block" style="background-image:url('img/imagen3.2.jpg')">
+      <div class="block-content">
+        <h3>USA</h3>
+        <p>La Fuerza Pública comienza a recuperar capacidad ofensiva gracias a tecnología y apoyo estadounidense.</p>
+        <button class="btn small" onclick="openModal('modal2-1999')">Ver más</button>
+      </div>
+    </article>
+    <article class="year-block" style="background-image:url('img/imagen3.3.jpg')">
+      <div class="block-content">
+        <h3>Turbay Cote</h3>
+        <p>FARC responde con acciones violentas: masacre de la familia Turbay Cote (Caquetá), secuestros y presión sobre autoridades locales.</p>
+        <button class="btn small" onclick="openModal('modal3-1999')">Ver más</button>
+      </div>
+    </article>
+    <article class="year-block" style="background-image:url('img/imagen3.4.jpg')">
+      <div class="block-content">
+        <h3>AUC, FARC y ELN</h3>
+        <p>Las AUC inician expansión en el sur del país, disputando territorios cocaleros a la guerrilla (Putumayo y sur de Bolívar).</p>
+        <button class="btn small" onclick="openModal('modal4-1999')">Ver más</button>
+      </div>
+    </article>
+    
+  </div>
+</div>
+<!-- ==================== 2000 ==================== -->
+<div id="2000" class="details">
+  <div class="overlay-header">
+    <h2>2000</h2>
+    <p>Desgaste del proceso de paz y expansión paramilitar</p>
+    <button class="btn" onclick="hideDetail('2000')">Cerrar</button>
+  </div>
+  <div class="year-blocks">
+    <article class="year-block" style="background-image:url('img/imagen4.1.jpg')">
+      <div class="block-content">
+        <h3>Ley 002 </h3>
+        <p>FARC lanza la “Ley 002” para cobrar "impuesto" a personas con más de 1 millón de dólares, provocando rechazo nacional.</p>
+        <button class="btn small" onclick="openModal('modal1-2000')">Ver más</button>
+      </div>
+    </article>
+    <article class="year-block" style="background-image:url('img/imagen4.2.jpg')">
+      <div class="block-content">
+        <h3>El Salado</h3>
+        <p>Se recrudecen las masacres: El Salado (Bolívar) con 60 víctimas en una semana.</p>
+        <button class="btn small" onclick="openModal('modal2-2000')">Ver más</button>
+      </div>
+    </article>
+    
+    <article class="year-block" style="background-image:url('img/imagen4.4.jpg')">
+      <div class="block-content">
+        <h3>Television</h3>
+        <p>La guerra llega a la televisión: entrevista a Carlos Castaño en Caracol genera escándalo nacional.</p>
+        <button class="btn small" onclick="openModal('modal4-2000')">Ver más</button>
+      </div>
+    </article>
+    <article class="year-block" style="background-image:url('img/imagen4.5.jpg')">
+      <div class="block-content">
+        <h3>Samper</h3>
+        <p>ELN insiste en una zona de despeje en el sur de Bolívar, mientras comunidades se dividen entre apoyo y rechazo al proceso.</p>
+        <button class="btn small" onclick="openModal('modal5-2000')">Ver más</button>
+      </div>
+    </article>
+    <article class="year-block" style="background-image:url('img/imagen4.6.jpg')">
+      <div class="block-content">
+        <h3>Bloque Calima</h3>
+        <p>Inicia operación del Bloque Calima de las AUC en Valle y Cauca, financiado por narcotraficantes del norte del Valle.</p>
+        <button class="btn small" onclick="openModal('modal6-2000')">Ver más</button>
+      </div>
+    </article>
+  </div>
+</div>
+<!-- ==================== 2001 ==================== -->
+<div id="2001" class="details">
+  <div class="overlay-header">
+    <h2>2001</h2>
+    <p>Crisis humanitaria y endurecimiento del conflicto. </p>
+    <button class="btn" onclick="hideDetail('2001')">Cerrar</button>
+  </div>
+  <div class="year-blocks">
+    <article class="year-block" style="background-image:url('img/imagen5.1.jpg')">
+      <div class="block-content">
+        <h3>Ataques de las FARC</h3>
+        <p>Aumentan ataques de FARC en zonas urbanas: bombas, secuestros masivos, sabotaje a energía y transporte.</p>
+        <button class="btn small" onclick="openModal('modal1-2001')">Ver más</button>
+      </div>
+    </article>
+    <article class="year-block" style="background-image:url('img/imagen5.2.jpg')">
+      <div class="block-content">
+        <h3>USA 11/09</h3>
+        <p>Estados Unidos endurece postura frente a guerrillas tras el 11 de septiembre, clasificándolas como terroristas.</p>
+        <button class="btn small" onclick="openModal('modal2-2001')">Ver más</button>
+      </div>
+    </article>
+    <article class="year-block" style="background-image:url('img/imagen5.3.jpg')">
+      <div class="block-content">
+        <h3>Paramilitares vs Guerrillas</h3>
+        <p>Paramilitares y guerrillas compiten violentamente por zonas estratégicas como Catatumbo, Montes de María y Magdalena Medio.</p>
+        <button class="btn small" onclick="openModal('modal3-2001')">Ver más</button>
+      </div>
+    </article>
+    <article class="year-block" style="background-image:url('img/imagen5.4.jpg')">
+      <div class="block-content">
+        <h3>Sociedad</h3>
+        <p>La sociedad civil se radicaliza, crece el apoyo a soluciones militares frente al fracaso del diálogo.</p>
+        <button class="btn small" onclick="openModal('modal4-2001')">Ver más</button>
+      </div>
+    </article>
+  </div>
+</div>
+<!-- ==================== 2002 ==================== -->
+<div id="2002" class="details">
+  <div class="overlay-header">
+    <h2>2002</h2>
+    <p>La sociedad civil se radicaliza, crece el apoyo a soluciones militares frente al fracaso del diálogo.</p>
+    <button class="btn" onclick="hideDetail('2002')">Cerrar</button>
+  </div>
+  <div class="year-blocks">
+    <article class="year-block" style="background-image:url('img/imagen6.1.jpg')">
+      <div class="block-content">
+        <h3>Retomo de Caguán</h3>
+        <p>FARC secuestra al senador Jorge Eduardo Gechem: Pastrana rompe el diálogo y ordena retomar el Caguán.</p>
+        <button class="btn small" onclick="openModal('modal1-2002')">Ver más</button>
+      </div>
+    </article>
+    <article class="year-block" style="background-image:url('img/imagen6.2.jpg')">
+      <div class="block-content">
+        <h3>Bojayá</h3>
+        <p>Aumentan los enfrentamientos entre guerrilla y paramilitares; la masacre de Bojayá (Chocó) deja al descubierto la tragedia humanitaria.</p>
+        <button class="btn small" onclick="openModal('modal2-2002')">Ver más</button>
+      </div>
+    </article>
+    <article class="year-block" style="background-image:url('img/imagen6.3.jpg')">
+      <div class="block-content">
+        <h3>Álvaro Uribe</h3>
+        <p>Álvaro Uribe gana las elecciones presidenciales con la promesa de una mano dura contra las guerrillas.</p>
+        <button class="btn small" onclick="openModal('modal3-2002')">Ver más</button>
+      </div>
+    </article>
+    <article class="year-block" style="background-image:url('img/imagen6.4.jpg')">
+      <div class="block-content">
+        <h3>Control de las AUC</h3>
+        <p>Las AUC controlan gran parte del Caribe, con poder político en el Congreso, alcaldías y gobernaciones.</p>
+        <button class="btn small" onclick="openModal('modal4-2002')">Ver más</button>
+      </div>
+    </article>
+    <article class="year-block" style="background-image:url('img/imagen6.5.jpg')">
+      <div class="block-content">
+        <h3>Atrntado de las FARC</h3>
+        <p>FARC intensifica ofensiva urbana: atentado en Villavicencio y ataque al Club El Nogal en Bogotá (2003).</p>
+        <button class="btn small" onclick="openModal('modal5-2002')">Ver más</button>
+      </div>
+    </article>
+  </div>
+</div>    
+<!-- ==================== 2003 ==================== -->
+<div id="2003" class="details">
+  <div class="overlay-header">
+    <h2>2003 - 2004</h2>
+    <p>Fragmentación del conflicto y crisis de legitimidad</p>
+    <button class="btn" onclick="hideDetail('2003')">Cerrar</button>
+  </div>
+  <div class="year-blocks">
+    <article class="year-block" style="background-image:url('img/imagen7.1.jpg')">
+      <div class="block-content">
+        <h3>Diálogos</h3>
+        <p>AUC comienzan diálogos de desmovilización en Santa Fe de Ralito, pero muchas estructuras permanecen activas.</p>
+        <button class="btn small" onclick="openModal('modal1-2003')">Ver más</button>
+      </div>
+    </article>
+    <article class="year-block" style="background-image:url('img/imagen7.2.jpg')">
+      <div class="block-content">
+        <h3>FARC Pierde fuerza militar</h3>
+        <p>Las FARC pierden fuerza militar, pero siguen presentes en más de la mitad del país.</p>
+        <button class="btn small" onclick="openModal('modal2-2003')">Ver más</button>
+      </div>
+    </article>
+    <article class="year-block" style="background-image:url('img/imagen7.3.jpg')">
+      <div class="block-content">
+        <h3>Divisiones en el ELN</h3>
+        <p>El ELN queda replegado a zonas del nororiente y sufre divisiones internas.</p>
+        <button class="btn small" onclick="openModal('modal3-2003')">Ver más</button>
+      </div>
+    </article>
+    <article class="year-block" style="background-image:url('img/imagen7.4.jpg')">
+      <div class="block-content">
+        <h3>Economías ilegales</h3>
+        <p>El conflicto se convierte en una guerra por economías ilegales: coca en el sur, palma, ganadería y minería en el norte.</p>
+        <button class="btn small" onclick="openModal('modal4-2003')">Ver más</button>
+      </div>
+    </article>
+    <article class="year-block" style="background-image:url('img/imagen7.5.jpg')">
+      <div class="block-content">
+        <h3>Desplazamiento forzado</h3>
+        <p>El país rural es reconfigurado a sangre y fuego: más de la mitad de las tierras cultivables están abandonadas por el desplazamiento forzado.</p>
+        <button class="btn small" onclick="openModal('modal5-2003')">Ver más</button>
+      </div>
+    </article>
+  </div>
+</div>
+<!-- ==================== 2004 ==================== -->
+<div id="2004" class="details">
+  <div class="overlay-header">
+    <h2>2004</h2>
+    <p>Fragmentación del conflicto y crisis de legitimidad</p>
+    <button class="btn" onclick="hideDetail('2004')">Cerrar</button>
+  </div>
+  <div class="year-blocks">
+    <article class="year-block" style="background-image:url('img/imagen7.1.jpg')">
+      <div class="block-content">
+        <h3>diálogos</h3>
+        <p>AUC comienzan diálogos de desmovilización en Santa Fe de Ralito, pero muchas estructuras permanecen activas.</p>
+        <button class="btn small" onclick="openModal('modal1-2003')">Ver más</button>
+      </div>
+    </article>
+    <article class="year-block" style="background-image:url('img/imagen7.2.jpg')">
+      <div class="block-content">
+        <h3>FARC Pierde fuerza militar</h3>
+        <p>Las FARC pierden fuerza militar, pero siguen presentes en más de la mitad del país.</p>
+        <button class="btn small" onclick="openModal('modal2-2003')">Ver más</button>
+      </div>
+    </article>
+    <article class="year-block" style="background-image:url('img/imagen7.3.jpg')">
+      <div class="block-content">
+        <h3>Divisiones en el ELN</h3>
+        <p>El ELN queda replegado a zonas del nororiente y sufre divisiones internas.</p>
+        <button class="btn small" onclick="openModal('modal3-2003')">Ver más</button>
+      </div>
+    </article>
+    <article class="year-block" style="background-image:url('img/imagen7.4.jpg')">
+      <div class="block-content">
+        <h3>Economías ilegales</h3>
+        <p>El conflicto se convierte en una guerra por economías ilegales: coca en el sur, palma, ganadería y minería en el norte.</p>
+        <button class="btn small" onclick="openModal('modal4-2003')">Ver más</button>
+      </div>
+    </article>
+    <article class="year-block" style="background-image:url('img/imagen7.5.jpg')">
+      <div class="block-content">
+        <h3>desplazamiento forzado</h3>
+        <p>El país rural es reconfigurado a sangre y fuego: más de la mitad de las tierras cultivables están abandonadas por el desplazamiento forzado.</p>
+        <button class="btn small" onclick="openModal('modal5-2003')">Ver más</button>
+      </div>
+    </article>
+  </div>
+</div>
+
+  </section>
+
+  <!-- MODALES (duplicar también por año) -->
+  <!-- Aquí solo te pongo 1996 y 1997 como ejemplo -->
+  <div id="modal1-1996" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal('modal1-1996')">&times;</span>
+      <h3>Conflicto escala</h3>
+      <p>El conflicto escala a niveles inéditos: masacres, desplazamientos y control violento del territorio por parte de guerrillas y paramilitares.
+En 1996, el conflicto armado alcanzó un punto de máxima intensidad. Las guerrillas —principalmente las FARC y el ELN— incrementaron sus acciones militares, pasando de simples emboscadas a operaciones de gran envergadura contra bases militares y poblaciones enteras. Los paramilitares, que habían crecido en los años anteriores bajo la figura de las Convivir y con apoyo de sectores de poder regional, extendieron su influencia utilizando las masacres como herramienta para sembrar terror. La población civil empezó a vivir en carne propia la guerra: las masacres, asesinatos selectivos y el desplazamiento forzado se volvieron prácticas recurrentes. Miles de familias campesinas fueron obligadas a abandonar sus tierras, que eran posteriormente ocupadas o utilizadas por los grupos armados para garantizar corredores estratégicos de narcotráfico o para proyectos económicos ligados a ganadería y cultivos ilícitos. Para finales de ese año, Colombia ya figuraba en informes internacionales como uno de los países con la mayor crisis humanitaria del continente, y la violencia se convirtió en una experiencia cotidiana en regiones rurales como Urabá, Putumayo, Caquetá, Meta y el Magdalena Medio.
+</p>
+    </div>
+  </div>
+  <div id="modal2-1996" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal('modal2-1996')">&times;</span>
+      <h3>Asalto militar</h3>
+      <p>Las FARC asaltan la base militar de Las Delicias, Putumayo: retienen a 70 miembros de la Fuerza Pública.
+El ataque a la base militar de Las Delicias, en Putumayo, ocurrido el 30 de agosto de 1996, fue una de las operaciones más emblemáticas y demoledoras ejecutadas por las FARC. Cerca de 400 guerrilleros, fuertemente armados y organizados en columnas móviles, rodearon el batallón y lo sometieron tras horas de combate. El saldo fue trágico: 27 militares muertos, 16 heridos y 60 secuestrados, que fueron utilizados como prisioneros de guerra durante meses. Este hecho representó no solo un golpe militar al Estado, sino también un impacto psicológico para la opinión pública, pues evidenció la debilidad de las Fuerzas Armadas en regiones periféricas y la creciente capacidad ofensiva de la guerrilla. La operación de Las Delicias fue ampliamente difundida por los medios de comunicación y se convirtió en un símbolo de la fuerza de las FARC, quienes se presentaban como un ejército irregular en ascenso y no simplemente como un grupo armado rural. El Ejército, por su parte, quedó cuestionado en su preparación, logística e inteligencia, generando tensiones internas en el alto mando militar.
+</p>
+    </div>
+  </div>
+  <div id="modal3-1996" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal('modal3-1996')">&times;</span>
+      <h3>Proceso 8.000</h3>
+      <p>Comienza el debilitamiento del gobierno Samper, afectado por el escándalo del Proceso 8.000, sin capacidad para negociar con los grupos armados.
+El gobierno de Ernesto Samper (1994–1998) se encontraba profundamente debilitado debido al Proceso 8.000, un escándalo político que reveló la entrada de dineros del narcotráfico, específicamente del cartel de Cali, en la financiación de su campaña presidencial. Aunque Samper siempre negó conocer esa situación, las pruebas y testimonios llevaron a un aislamiento internacional sin precedentes: Estados Unidos le retiró la visa al mandatario, lo excluyó de apoyos diplomáticos y militares, y Colombia quedó sumida en una crisis de legitimidad. Esta fragilidad política impactó directamente en la capacidad del Estado para enfrentar el conflicto. Mientras el ministro de Defensa, general Harold Bedoya, promovía una línea militarista dura, el ministro del Interior, Horacio Serpa, buscaba abrir canales de diálogo. La falta de cohesión interna en el gobierno impidió construir una política de paz consistente. Por otro lado, la desconfianza de la opinión pública hacia Samper limitaba su margen de maniobra: ni las guerrillas lo reconocían como un interlocutor legítimo ni la comunidad internacional le brindaba respaldo. Este vacío de autoridad favoreció la expansión simultánea de guerrillas y paramilitares, quienes aprovecharon la crisis para afianzar control territorial y consolidar su poder en distintas regiones del país
+</p>
+    </div>
+  </div>
+  </div>
+
+  <!-- === 1997 modales === -->
+  <div id="modal1-1997" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal('modal1-1997')">&times;</span>
+      <h3>Convivir</h3>
+      <p>Se consolidan las Convivir (cooperativas de seguridad privada) que luego se transforman en grupos paramilitares clandestinos.
+En 1997, las llamadas Convivir, cooperativas de seguridad privada avaladas por el Estado a partir de 1994, alcanzaron su mayor nivel de expansión. En teoría, habían sido creadas para que campesinos, ganaderos y comerciantes se organizaran y colaboraran con la Fuerza Pública en la defensa contra la guerrilla. Sin embargo, muchas fueron cooptadas por narcotraficantes y jefes paramilitares, que aprovecharon el marco legal para operar con apariencia de legitimidad. Ese mismo año, la Corte Constitucional limitó sus funciones, prohibiéndoles portar armas de uso privativo de las Fuerzas Armadas y realizar labores de inteligencia. Como respuesta, varias Convivir pasaron a la clandestinidad, convirtiéndose en estructuras paramilitares con mayor poder económico y militar. El tránsito de la legalidad a la ilegalidad marcó un punto clave: lo que empezó como un experimento de seguridad comunitaria terminó fortaleciéndose como la base de la expansión paramilitar a nivel nacional.
+</p>
+    </div>
+  </div>
+  <div id="modal2-1997" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal('modal2-1997')">&times;</span>
+      <h3>AUC</h3>
+      <p>Se funda oficialmente las Autodefensas Unidas de Colombia (AUC), que agrupan nueve organizaciones paramilitares con ambición política nacional.
+Ese mismo año, bajo el liderazgo de Carlos Castaño, las organizaciones paramilitares regionales decidieron unificarse en una sola federación: las Autodefensas Unidas de Colombia (AUC). Este grupo reunió inicialmente a nueve bloques armados provenientes de Córdoba, Urabá, el Magdalena Medio y la Costa Caribe, entre otras regiones. Con esta unión, el paramilitarismo adquirió un carácter nacional y se dotó de un discurso político: además de presentarse como fuerza contrainsurgente, las AUC proclamaron su intención de “refundar la patria”, intervenir en la vida política y convertirse en un actor reconocido en la guerra colombiana. Bajo su mando centralizado, las AUC incrementaron sus ataques contra las guerrillas, pero también contra líderes sociales, sindicalistas, defensores de derechos humanos y comunidades campesinas acusadas de colaborar con la insurgencia. Este fue el inicio de una etapa de violencia sistemática y planificada que buscaba eliminar toda forma de oposición política en los territorios donde operaban.
+</p>
+    </div>
+  </div>
+  <div id="modal3-1997" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal('modal3-1997')">&times;</span>
+      <h3>Alianzas</h3>
+      <p>Masacres como Mapiripán (Meta) y El Aro (Antioquia) revelan vínculos entre Ejército y paramilitares.
+El año 1997 también quedó marcado por dos de las masacres más emblemáticas del conflicto. En julio, un grupo de aproximadamente 200 paramilitares llegó a Mapiripán, Meta, tras ser transportados en aviones y camiones sin ser detenidos por controles militares. Durante cinco días, asesinaron, torturaron y descuartizaron a decenas de campesinos, cuyos cuerpos fueron arrojados al río Guaviare. La magnitud del horror y la duración del ataque solo fueron posibles gracias a la omisión de la Brigada VII del Ejército, que conocía de antemano la incursión y no intervino.
+Meses después, en octubre, ocurrió la masacre de El Aro, en Antioquia. Durante seis días, paramilitares arrasaron con la población, asesinaron a 15 campesinos, incendiaron casas y robaron ganado, desplazando a más de 1.000 habitantes. Investigaciones posteriores demostraron que unidades militares de la zona no solo no actuaron, sino que colaboraron logísticamente con los paramilitares. Estas masacres se convirtieron en pruebas claras de la connivencia entre sectores del Estado y el paramilitarismo, provocando denuncias internacionales contra Colombia por violaciones sistemáticas a los derechos humanos.
+</p>
+    </div>
+  </div>
+  <div id="modal4-1997" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal('modal4-1997')">&times;</span>
+      <h3>Desplazamientos</h3>
+      <p>Comienzan los desplazamientos masivos, Colombia se convierte en el segundo país con más desplazados del mundo.
+La violencia paramilitar, sumada a la ofensiva guerrillera, provocó que miles de campesinos abandonaran sus hogares en 1997. El desplazamiento dejó de ser un fenómeno aislado y se convirtió en un drama estructural. Familias enteras llegaban a las periferias de las grandes ciudades como Medellín, Bogotá y Cali en condiciones precarias, viviendo en barrios marginales y sin apoyo estatal. Ese año, Colombia se consolidó como el segundo país del mundo con más población desplazada, solo detrás de Sudán. El despojo de tierras, impulsado por paramilitares en alianza con élites económicas, se convirtió en una estrategia planificada: territorios fértiles fueron usurpados para expandir la ganadería extensiva, el cultivo de palma africana y la siembra de coca, configurando un nuevo mapa agrario marcado por la violencia.
+</p>
+    </div>
+  </div>
+  <div id="modal5-1997" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal('modal5-1997')">&times;</span>
+      <h3>Uraba</h3>
+      <p>Paramilitares consolidan su presencia en Urabá con apoyo local, eliminando la resistencia guerrillera y reconfigurando el poder político regional.
+La región de Urabá antioqueño, una de las más conflictivas del país, se convirtió en un laboratorio del poder paramilitar. Los hermanos Castaño, originarios de Córdoba y líderes de las AUC, lograron expulsar a las guerrillas que habían tenido fuerte presencia en la zona. Para ello, ejecutaron campañas sistemáticas de asesinatos contra sindicalistas, líderes comunitarios y campesinos vinculados a la izquierda. Con el respaldo de sectores bananeros, políticos locales y parte de la Fuerza Pública, los paramilitares consolidaron un control territorial casi absoluto. Este dominio no solo se tradujo en la derrota de la guerrilla, sino también en la imposición de un nuevo orden político: los candidatos apoyados por los paramilitares comenzaron a ocupar alcaldías, concejos municipales y cargos regionales, en lo que sería el inicio de la llamada parapolítica. Urabá se convirtió en un ejemplo de cómo la violencia paramilitar no solo buscaba derrotar militarmente a la insurgencia, sino también transformar la estructura social y política de las regiones.
+</p>
+    </div>
+  </div>
+  
+<!-- === 1998 modales === -->
+  <div id="modal1-1998" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal('modal1-1998')">&times;</span>
+    <h3>El Caguán</h3>
+    <p>Se despeja el Caguán (Caquetá) para instalar una zona desmilitarizada como escenario de diálogo.
+Con la llegada de Andrés Pastrana a la presidencia en agosto de 1998, se abrió una nueva fase del conflicto: el proceso de paz del Caguán. Como gesto de confianza hacia las FARC, el gobierno ordenó despejar cinco municipios del Caquetá y el sur del Meta, creando una zona desmilitarizada de 42.000 km². La idea era instalar allí la mesa de negociación y avanzar en la construcción de acuerdos de paz. Sin embargo, esta medida fue ampliamente cuestionada. Para muchos sectores, el despeje significó entregar el control de una región estratégica a las FARC, quienes aprovecharon la ausencia de Fuerza Pública para consolidar su poder militar, entrenar combatientes, reclutar menores, expandir el narcotráfico y utilizar la zona como retaguardia segura. Aunque el gobierno buscaba legitimidad internacional al mostrarse abierto al diálogo, internamente creció la percepción de que se estaba cediendo soberanía.
+</p>
+  </div>
+</div>
+<div id="modal2-1998" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal('modal2-1998')">&times;</span>
+    <h3>Las FARC</h3>
+    <p>Las FARC fortalecen su control en el sur del país, intensifican el secuestro y sabotaje a infraestructura.
+Mientras el proceso de paz se desarrollaba en el Caguán, las FARC ampliaron su influencia en regiones como Caquetá, Putumayo y Guaviare. La guerrilla combinó el control social con la presión militar, incrementando secuestros de políticos, empresarios y civiles, así como el cobro de “impuestos” al narcotráfico y a la producción agrícola. Además, intensificaron ataques contra infraestructura estratégica: torres de energía, oleoductos y carreteras, lo que generó graves impactos económicos y ambientales. Estas acciones minaban la confianza de la población en el proceso de paz, al evidenciar que la guerrilla no estaba realmente comprometida con el cese de hostilidades.
+</p>
+  </div>
+</div>
+<div id="modal3-1998" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal('modal3-1998')">&times;</span>
+    <h3>Las AUC</h3>
+    <p>Las AUC lanzan una ofensiva nacional con masacres en Meta y Barrancabermeja.
+En respuesta al fortalecimiento de las FARC, los paramilitares iniciaron en 1998 una ofensiva nacional. En Barrancabermeja, puerto petrolero estratégico, perpetraron masacres selectivas para eliminar cualquier influencia de las milicias urbanas del ELN. En Meta, los paramilitares atacaron comunidades rurales, acusándolas de colaborar con la guerrilla. Estas acciones no solo buscaban derrotar militarmente a los insurgentes, sino también consolidar un control social mediante el terror. El impacto en la población fue devastador: centenares de muertos y desplazados que se sumaron a la crisis humanitaria.
+</p>
+  </div>
+</div>
+<div id="modal4-1998" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal('modal4-1999')">&times;</span>
+    <h3>Milicias guerrilleras</h3>
+    <p>Comienza la urbanización del conflicto: los paramilitares ingresan a barrios con milicias guerrilleras.
+A partir de este año, la guerra dejó de ser exclusivamente rural. En ciudades como Medellín, Barrancabermeja y Cúcuta, los paramilitares ingresaron a barrios populares donde las guerrillas habían instalado milicias urbanas. Esto provocó una violencia de proximidad: asesinatos en calles, desapariciones forzadas y control armado de la vida cotidiana en los barrios. En Medellín, por ejemplo, las comunas se convirtieron en escenarios de enfrentamientos constantes entre milicias de las FARC y el ELN, y grupos paramilitares que buscaban expulsarlas.
+</p>
+  </div>
+</div>
+<div id="modal5-1998" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal('modal5-1999')">&times;</span>
+    <h3>Debilitamiento del ELN</h3>
+    <p>El ELN sufre debilitamiento en el norte del país frente al avance paramilitar.
+Mientras las FARC se fortalecían en el sur, el ELN entró en un periodo de debilitamiento. En regiones del norte, como el Magdalena Medio y el sur de Bolívar, los paramilitares avanzaron con fuerza, expulsando a las milicias elenas y tomando el control de economías ilegales y rutas del narcotráfico. La pérdida de corredores estratégicos redujo la capacidad operativa del ELN y lo obligó a replegarse hacia zonas más limitadas, lo que acentuó su papel secundario frente al protagonismo de las FARC.</p>
+  </div>
+</div>
+
+<!-- === 1999 modales === -->
+  <div id="modal1-1999" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal('modal1-1999')">&times;</span>
+    <h3>Plan Colombia</h3>
+    <p>Inicia el Plan Colombia, que prioriza la estrategia militar contra el narcotráfico y la guerrilla.
+En 1999 se diseñó el Plan Colombia, un programa conjunto entre el gobierno de Pastrana y Estados Unidos. Aunque inicialmente se presentó como un plan integral de desarrollo, en la práctica se convirtió en una estrategia de carácter militar y antidrogas. Estados Unidos aportó miles de millones de dólares para financiar fumigaciones aéreas de cultivos ilícitos, dotar de helicópteros Black Hawk y Huey al Ejército, entrenar tropas y fortalecer la capacidad de inteligencia militar. El objetivo oficial era reducir el narcotráfico y debilitar a las guerrillas, consideradas parte integral del negocio de la cocaína. Sin embargo, las comunidades rurales denunciaron graves impactos ambientales y en salud por las fumigaciones, así como un aumento de la violencia en zonas cocaleras.
+</p>
+  </div>
+</div>
+<div id="modal2-1999" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal('modal2-1999')">&times;</span>
+    <h3>USA</h3>
+    <p>La Fuerza Pública comienza a recuperar capacidad ofensiva gracias a tecnología y apoyo estadounidense.
+Con los recursos del Plan Colombia, las Fuerzas Armadas adquirieron un poder de combate sin precedentes. Se crearon batallones móviles de contraguerrilla, se modernizaron equipos y se implementaron operaciones aéreas y de inteligencia más sofisticadas. Esto permitió al Estado recuperar terreno en zonas donde antes no tenía presencia. Sin embargo, el fortalecimiento militar no fue acompañado de una política social sólida, lo que mantuvo las causas estructurales del conflicto sin resolver.
+</p>
+  </div>
+</div>
+<div id="modal3-1999" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal('modal3-1999')">&times;</span>
+    <h3>Turbay Cote</h3>
+    <p>FARC responde con acciones violentas: masacre de la familia Turbay Cote (Caquetá), secuestros y presión sobre autoridades locales.
+En respuesta al avance del Estado, las FARC intensificaron la violencia. En 1999 perpetraron la masacre de la familia Turbay Cote, en Caquetá, donde asesinaron a varios miembros de una familia con trayectoria política regional. Además, continuaron con secuestros masivos como fuente de financiamiento y presión política, llegando incluso a detener buses completos para secuestrar pasajeros. Las autoridades locales en municipios rurales quedaron sometidas a amenazas y ataques constantes, lo que debilitó la institucionalidad en gran parte del país.
+</p>
+  </div>
+</div>
+<div id="modal4-1999" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal('modal4-1999')">&times;</span>
+    <h3>AUC, Farc y ELN</h3>
+    <p>Las AUC inician expansión en el sur del país, disputando territorios cocaleros a la guerrilla (Putumayo y sur de Bolívar).
+Mientras las FARC mantenían control sobre las zonas cocaleras, las AUC decidieron avanzar hacia esos mismos territorios. En Putumayo y el sur de Bolívar, los paramilitares iniciaron ofensivas armadas con el fin de disputar el control de cultivos de coca y laboratorios de procesamiento. Este choque convirtió a las comunidades campesinas en víctimas de masacres y desplazamientos masivos. La disputa no solo era militar, sino también económica: ambos grupos buscaban dominar el lucrativo negocio de la droga. Tiempo después aumentan las confrontaciones entre FARC y ELN (como en Oriente antioqueño).
+La presión de los paramilitares y del Estado empujó a las guerrillas a disputar entre sí territorios estratégicos. En regiones como el Oriente antioqueño, FARC y ELN se enfrentaron directamente, dejando centenares de muertos. Estos combates evidenciaron la competencia entre ambas organizaciones por mantener influencia en corredores de movilidad, economías ilícitas y control social. La fragmentación de la insurgencia debilitó aún más sus posibilidades de negociación conjunta con el Estado.
+</p>
+  </div>
+</div>
+
+
+<!-- Modales 2000 -->
+
+
+<div id="modal1-2000" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal('modal1-2000')">&times;</span>
+    <h3>Ley 002</h3>
+    <p>FARC lanza la “Ley 002” para cobrar "impuesto" a personas con más de 1 millón de dólares, provocando rechazo nacional.
+En 2000, las FARC emitieron un decreto conocido como “Ley 002”, mediante el cual exigían el pago de un “impuesto” a empresarios, ganaderos, comerciantes y políticos con patrimonios superiores a un millón de dólares. Quienes se negaran serían secuestrados y retenidos hasta pagar la suma exigida. Esta medida generó un enorme rechazo en la sociedad colombiana, pues convirtió el secuestro en un mecanismo oficializado de financiación guerrillera. Para sectores empresariales y políticos, fue la prueba de que las FARC habían abandonado cualquier propósito político para convertirse en una organización esencialmente criminal. A nivel internacional, el decreto afectó gravemente la imagen del proceso de paz, ya que mostraba a la guerrilla como un actor que usaba la negociación solo como fachada mientras fortalecía su aparato militar y financiero.
+</p>
+  </div>
+</div>
+<div id="modal2-2000" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal('modal2-2000')">&times;</span>
+    <h3>El Salado</h3>
+    <p>Se recrudecen las masacres: El Salado (Bolívar) con 60 víctimas en una semana.
+Ese mismo año, los paramilitares de las AUC perpetraron una de las masacres más brutales del conflicto en el corregimiento de El Salado, Bolívar. Durante una semana, asesinaron a alrededor de 60 campesinos, utilizando métodos de tortura y ejecuciones públicas frente a la comunidad. Los paramilitares acusaban a los habitantes de colaborar con la guerrilla, aunque en realidad la masacre tenía como propósito sembrar terror y consolidar el control en los Montes de María, una zona estratégica por sus rutas de salida al mar Caribe. El episodio causó un desplazamiento masivo y se convirtió en un símbolo del horror paramilitar, al mostrar cómo el terror colectivo era usado para arrasar con comunidades enteras.
+</p>
+  </div>
+</div>
+<div id="modal3-2000" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal('modal3-2000')">&times;</span>
+    <h3>Turbay Cote</h3>
+    <p>Descripción completa del evento 3 de 2000.</p>
+  </div>
+</div>
+<div id="modal4-2000" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal('modal4-2000')">&times;</span>
+    <h3>Television</h3>
+    <p>La guerra llega a la televisión: entrevista a Carlos Castaño en Caracol genera escándalo nacional.
+En abril de 2000, el canal Caracol transmitió una entrevista exclusiva con Carlos Castaño, máximo líder de las AUC. En ella, Castaño se presentó como un actor político con capacidad de decisión sobre el futuro del país, justificando las acciones de su organización como una defensa de la sociedad frente a la guerrilla. La entrevista causó indignación nacional e internacional, pues le dio visibilidad y cierta legitimidad a un jefe paramilitar acusado de masacres y narcotráfico. También reveló la influencia creciente de las AUC, que ya controlaban amplios territorios y tenían nexos con sectores políticos, militares y empresariales.
+</p>
+  </div>
+</div>
+<div id="modal5-2000" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal('modal5-2000')">&times;</span>
+    <h3>Samper</h3>
+    <p>ELN insiste en una zona de despeje en el sur de Bolívar, mientras comunidades se dividen entre apoyo y rechazo al proceso.
+El ELN, debilitado militarmente frente a las FARC y los paramilitares, buscó en el año 2000 abrir su propio proceso de paz con el gobierno de Pastrana. Su propuesta fue establecer una zona de despeje en el sur de Bolívar para iniciar negociaciones. Sin embargo, las comunidades de la región estaban divididas: algunos sectores vieron en la propuesta una oportunidad para reducir la violencia, mientras otros temían que el despeje se convirtiera en una nueva base de operaciones insurgentes, como estaba ocurriendo en el Caguán. El debate mostró el desgaste social frente a los diálogos y la desconfianza hacia los grupos armados.
+</p>
+  </div>
+</div>
+<div id="modal6-2000" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal('modal6-2000')">&times;</span>
+    <h3>Bloque Calima</h3>
+    <p>Inicia operación del Bloque Calima de las AUC en Valle y Cauca, financiado por narcotraficantes del norte del Valle.
+Ese mismo año nació el Bloque Calima de las AUC, con fuerte financiación de narcotraficantes del cartel del norte del Valle. Su creación permitió la expansión paramilitar hacia el Valle del Cauca y el Cauca, dos departamentos estratégicos por su ubicación en el Pacífico y su producción agrícola. El Bloque Calima aplicó métodos de extrema violencia, como masacres y desapariciones, contra comunidades campesinas y afrodescendientes acusadas de apoyar a la guerrilla. Su aparición marcó el inicio de un periodo de terror en el suroccidente colombiano, consolidando la presencia paramilitar en regiones donde antes tenían poco alcance.
+</p>
+  </div>
+</div>
+<!-- Modales 2001 -->
+<div id="modal1-2001" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal('modal1-2001')">&times;</span>
+    <h3>Ataques de las FARC</h3>
+    <p>Aumentan ataques de FARC en zonas urbanas: bombas, secuestros masivos, sabotaje a energía y transporte.
+En 2001, las FARC intensificaron su ofensiva urbana. Las principales ciudades y carreteras del país fueron escenario de atentados con explosivos, secuestros colectivos conocidos como “pescas milagrosas” y ataques a torres de energía que dejaron a poblaciones enteras sin servicio eléctrico. Estos hechos tenían un doble propósito: presionar al gobierno en medio del proceso de paz y demostrar que podían golpear al Estado no solo en lo rural, sino también en los centros urbanos y económicos. El impacto fue enorme en la opinión pública, que comenzó a perder la esperanza en el diálogo y a exigir una salida militar al conflicto.
+</p>
+  </div>
+</div>
+<div id="modal2-2001" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal('modal2-2001')">&times;</span>
+    <h3>USA 11/09</h3>
+    <p>Estados Unidos endurece postura frente a guerrillas tras el 11 de septiembre, clasificándolas como terroristas.
+El 11 de septiembre de 2001 marcó un cambio global en la política internacional. Tras los atentados en Nueva York y Washington, Estados Unidos adoptó una estrategia de “guerra contra el terrorismo”. En ese marco, las FARC y el ELN fueron oficialmente clasificados como organizaciones terroristas. Esto legitimó aún más el enfoque militar del Plan Colombia y aseguró un aumento en la cooperación estadounidense en materia de inteligencia, recursos y entrenamiento. Para las guerrillas, el cambio fue un golpe político devastador: pasaron de ser vistas como actores insurgentes con pretensiones de diálogo a ser catalogadas internacionalmente como terroristas sin legitimidad.
+</p>
+  </div>
+</div>
+<div id="modal3-2001" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal('modal3-2001')">&times;</span>
+    <h3>Paramilitares vs Guerrillas</h3>
+    <p>Paramilitares y guerrillas compiten violentamente por zonas estratégicas como Catatumbo, Montes de María y Magdalena Medio.
+Ese mismo año, el enfrentamiento directo entre guerrillas y paramilitares se agudizó. Regiones estratégicas como el Catatumbo (Norte de Santander), los Montes de María (Bolívar y Sucre) y el Magdalena Medio se convirtieron en escenarios de guerra abierta. Ambos bandos luchaban por el control de corredores del narcotráfico, rutas de movilidad y territorios agrícolas. En la práctica, la población civil fue la más afectada, pues tanto guerrilla como paramilitares utilizaban masacres, desplazamientos y amenazas como mecanismos de dominio. El resultado fue una de las fases más crueles del conflicto, con miles de víctimas en un solo año.
+</p>
+  </div>
+</div>
+<div id="modal4-2001" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal('modal4-2001')">&times;</span>
+    <h3>Sociedad</h3>
+    <p>La sociedad civil se radicaliza, crece el apoyo a soluciones militares frente al fracaso del diálogo.
+El desgaste del proceso de paz y el aumento de la violencia generaron un cambio en la opinión pública. Las movilizaciones ciudadanas que antes pedían negociación comenzaron a volcarse hacia el respaldo a la salida militar. Sectores urbanos, cansados del secuestro, el boleteo y la violencia en carreteras, empezaron a apoyar candidatos y discursos que promovían la “mano dura” contra la insurgencia. Este clima social abrió el camino para el ascenso político de Álvaro Uribe, quien representaría esa opción en las elecciones de 2002.
+</p>
+  </div>
+</div>
+<!-- Modales 2002 -->
+<div id="modal1-2002" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal('modal1-2002')">&times;</span>
+    <h3>Retomo de Caguán</h3>
+    <p>FARC secuestra al senador Jorge Eduardo Gechem: Pastrana rompe el diálogo y ordena retomar el Caguán.
+El 20 de febrero de 2002, las FARC secuestraron al senador Jorge Eduardo Gechem en pleno vuelo entre Neiva y Bogotá. Este hecho fue la gota que colmó la paciencia del gobierno de Pastrana, que de inmediato dio por terminadas las negociaciones y ordenó la recuperación militar de la zona de despeje del Caguán. La ruptura del proceso de paz desató una oleada de violencia, pues las FARC respondieron con una ofensiva militar en varias regiones. El fracaso del Caguán quedó grabado en la memoria colectiva como un ejemplo de la dificultad de negociar con la guerrilla y como símbolo de la desconfianza que marcaría futuras iniciativas de paz.
+</p>
+  </div>
+</div>
+<div id="modal2-2002" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal('modal2-2002')">&times;</span>
+    <h3>Bojayá</h3>
+    <p>Aumentan los enfrentamientos entre guerrilla y paramilitares; la masacre de Bojayá (Chocó) deja al descubierto la tragedia humanitaria.
+El 2 de mayo de 2002, en el municipio de Bojayá (Chocó), se produjo una de las peores tragedias del conflicto. En medio de combates entre las FARC y paramilitares por el control del río Atrato, un cilindro bomba lanzado por la guerrilla impactó la iglesia donde se refugiaban más de 300 civiles. El resultado fue la muerte de al menos 79 personas, en su mayoría mujeres y niños. La masacre de Bojayá mostró la magnitud de la catástrofe humanitaria que vivía Colombia, donde la población civil era tratada como objetivo militar por todos los actores armados.
+</p>
+  </div>
+</div>
+<div id="modal3-2002" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal('modal3-2002')">&times;</span>
+    <h3>Álvaro Uribe</h3>
+    <p>Álvaro Uribe gana las elecciones presidenciales con la promesa de una mano dura contra las guerrillas.
+En mayo de 2002, Álvaro Uribe fue elegido presidente en primera vuelta, rompiendo con décadas de bipartidismo entre liberales y conservadores. Su campaña se basó en la Seguridad Democrática, una política de “mano dura” contra la guerrilla que prometía recuperar el control del territorio, fortalecer a las Fuerzas Armadas y reducir la violencia. El triunfo de Uribe reflejó el hartazgo ciudadano frente al fracaso del proceso del Caguán y el deseo de una salida militar al conflicto.
+</p>
+  </div>
+</div>
+<div id="modal4-2002" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal('modal4-2002')">&times;</span>
+    <h3>Control de las AUC</h3>
+    <p>Las AUC controlan gran parte del Caribe, con poder político en el Congreso, alcaldías y gobernaciones.
+Para 2002, las AUC habían logrado consolidar su dominio en la Costa Caribe. En regiones como Córdoba, Sucre, Bolívar, Magdalena y Cesar, los paramilitares controlaban no solo el territorio, sino también la política local. A través de amenazas, asesinatos y alianzas con élites regionales, lograron incidir en elecciones locales y nacionales. Investigaciones posteriores demostraron que hasta un tercio del Congreso había sido elegido con apoyo directo o indirecto de los paramilitares, en lo que más tarde se conocería como el escándalo de la parapolítica.</p>
+  </div>
+</div>
+<div id="modal5-2002" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal('modal5-2002')">&times;</span>
+    <h3>Atrntado de las FARC</h3>
+    <p>FARC intensifica ofensiva urbana: atentado en Villavicencio y ataque al Club El Nogal en Bogotá (2003).
+Tras la ruptura del Caguán, las FARC decidieron llevar la guerra al corazón de las ciudades. En 2002 perpetraron atentados con explosivos en Villavicencio y otras capitales regionales. El episodio más recordado ocurrió en febrero de 2003, cuando un carro bomba explotó en el Club El Nogal de Bogotá, un exclusivo centro social, dejando 36 muertos y más de 200 heridos. Este atentado evidenció la capacidad de la guerrilla de atacar en la capital y marcó un punto de no retorno en la percepción pública: la insurgencia era vista ya no como un actor político, sino como una amenaza terrorista contra toda la sociedad.</p>
+  </div>
+</div>
+<!-- Modales 2003 - 2004 -->
+<div id="modal1-2003" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal('modal1-2003')">&times;</span>
+    <h3>Diálogos</h3>
+    <p>AUC comienzan diálogos de desmovilización en Santa Fe de Ralito, pero muchas estructuras permanecen activas.
+En 2003, bajo el gobierno de Uribe, se inició un proceso de negociación con las AUC en Santa Fe de Ralito (Córdoba). El acuerdo contemplaba la desmovilización progresiva de combatientes y la entrega de armas. Sin embargo, desde el inicio hubo críticas: muchos jefes paramilitares continuaron manejando negocios ilegales desde las zonas de concentración, y no todas las estructuras aceptaron desmovilizarse. Además, surgieron nuevas bandas criminales, conocidas como BACRIM, integradas por antiguos paramilitares que continuaron en el narcotráfico. El proceso dejó una sensación ambigua: aunque disminuyó parcialmente la violencia en algunas regiones, no eliminó las raíces del paramilitarismo.
+</p>
+  </div>
+</div>
+<div id="modal2-2003" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal('modal2-2003')">&times;</span>
+    <h3>FARC Pierde fuerza militar</h3>
+    <p>Las FARC pierden fuerza militar, pero siguen presentes en más de la mitad del país.
+Gracias a la política de Seguridad Democrática y al fortalecimiento militar con apoyo del Plan Colombia, las FARC comenzaron a sufrir reveses militares entre 2003 y 2004. El Ejército recuperó corredores estratégicos y logró operaciones exitosas contra campamentos guerrilleros. Sin embargo, la guerrilla mantuvo presencia en más de la mitad del país, especialmente en zonas selváticas y cocaleras. Aunque debilitadas, las FARC seguían siendo un actor de peso y demostraban capacidad de resistencia.
+</p>
+  </div>
+</div>
+<div id="modal3-2003" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal('modal3-2003')">&times;</span>
+    <h3>Divisiones en el ELN</h3>
+    <p>El ELN queda replegado a zonas del nororiente y sufre divisiones internas, mucho más debilitado que las FARC, terminó replegándose a zonas del nororiente, como Arauca y Norte de Santander. Internamente sufrió divisiones entre facciones que querían mantener la lucha armada y otras que buscaban explorar vías de negociación política. Su protagonismo dentro del conflicto disminuyó considerablemente, y su influencia territorial se vio reducida a enclaves aislados.</p>
+  </div>
+</div>
+<div id="modal4-2003" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal('modal4-2003')">&times;</span>
+    <h3>Economías ilegales</h3>
+    <p>El conflicto se convierte en una guerra por economías ilegales: coca en el sur, palma, ganadería y minería en el norte.
+Hacia 2003–2004, la lógica del conflicto cambió. Más que una lucha ideológica, se convirtió en una guerra por el control de economías ilegales y rentables. En el sur del país, guerrillas y paramilitares disputaban el dominio de los cultivos de coca y laboratorios de procesamiento. En el norte, los paramilitares se expandieron hacia zonas con potencial para la ganadería, la palma africana y la minería ilegal, utilizando el desplazamiento forzado para apropiarse de tierras. Esto transformó la guerra en un conflicto profundamente vinculado al narcotráfico y al despojo de recursos.
+</p>
+  </div>
+</div>
+<div id="modal5-2003" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal('modal5-2003')">&times;</span>
+    <h3>Desplazamiento forzado</h3>
+    <p>El país rural es reconfigurado a sangre y fuego: más de la mitad de las tierras cultivables están abandonadas por el desplazamiento forzado.
+El desplazamiento forzado alcanzó niveles históricos. Para 2004, más de la mitad de las tierras cultivables del país estaban abandonadas. Comunidades enteras habían sido expulsadas de sus territorios y los campesinos, desarraigados, se aglomeraban en cinturones de miseria en las grandes ciudades. Este fenómeno no solo generó una crisis humanitaria, sino que reconfiguró por completo la estructura agraria del país. Grandes extensiones de tierra quedaron en manos de narcotraficantes, empresarios aliados con el paramilitarismo o fueron utilizadas para proyectos agroindustriales impuestos por la fuerza. El campo colombiano quedó marcado por el despojo y la desigualdad, cuyas consecuencias persisten hasta hoy.
+</p>
+  </div>
+</div>
+
+<!-- Modales 2004 
+<div id="modal1-2004" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal('modal1-2004')">&times;</span>
+    <h3>Evento 1</h3>
+    <p>Descripción completa del evento 1 de 2004.</p>
+  </div>
+</div>
+<div id="modal2-2004" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal('modal2-2004')">&times;</span>
+    <h3>Evento 2</h3>
+    <p>Descripción completa del evento 2 de 2004.</p>
+  </div>
+</div>
+<div id="modal3-2004" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal('modal3-2004')">&times;</span>
+    <h3>Evento 3</h3>
+    <p>Descripción completa del evento 3 de 2004.</p>
+  </div>
+</div>
+<div id="modal4-2004" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal('modal4-2004')">&times;</span>
+    <h3>Evento 4</h3>
+    <p>Descripción completa del evento 4 de 2004.</p>
+  </div>
+</div>
+-->
+  <script src="js/main.js"></script>
+  <footer class="site-footer">
+    <p>Copyright © 2025. All Rights Reserved.</p>
+    <a href="https://www.instagram.com/ojosenelterritorio/" target="_blank" aria-label="Instagram">
+      <img src="img/instagram-icon.png" alt="Instagram" class="social-icon">
+    </a>
+  </footer>
+</body>
+</html>

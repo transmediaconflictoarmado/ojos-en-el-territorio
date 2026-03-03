@@ -1,0 +1,414 @@
+@import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Rubik+Dirt&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=BBH+Sans+Hegarty&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,800;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+/* --- Animación de entrada para el Hero --- */
+@keyframes fadeInUp {
+	from {
+		opacity: 0;
+		transform: translateY(20px);
+	}
+	to {
+		opacity: 1;
+		transform: translateY(0);
+	}
+}
+
+/* Reset simple y box-sizing */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+:root{
+	--bg-dark:#0C1D00;
+	--accent: rgb(10, 87, 57);
+	--medium-green: #224C03; /* Color para el título */
+	--muted:#f6f6f4;
+	--text:#222;
+    --light-text: #e5e5e5; 
+}
+
+/* Tipografía y base */
+body{
+	font-family: "Lato", sans-serif;
+	color: var(--text);
+	background: #fff;
+	line-height: 1.5;
+	padding-top: 64px; 
+}
+
+/* === NAVBAR === */
+.navbar {
+	font-family: "Montserrat", sans-serif;
+	font-weight: 900;
+	position: fixed;
+	top: 0;
+	left: 0;
+	right: 0;
+	height: 64px;
+	background: var(--bg-dark);
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	padding: 0 60px;
+	z-index: 1000;
+}
+.nav-links {
+	display: flex;
+	align-items: center;
+	gap: 40px;
+}
+.nav-links a {
+	color: #fff;
+	text-decoration: none;
+	font-weight: 600;
+	font-size: 1rem;
+	transition: color 0.2s ease;
+}
+.nav-links a:hover {
+	color: var(--accent);
+}
+.nav-logo img {
+	height: 32px;
+	width: auto;
+	display: block;
+	transition: transform 0.3s ease;
+}
+.nav-logo img:hover {
+	transform: scale(1.05);
+}
+
+/* =========================HERO */
+
+.hero {
+	position: relative;
+	background-color: #f3f3f3;
+
+	/* RECORTE ARRIBA */
+	background-image: url("../img/recorte.svg");
+	background-repeat: no-repeat;
+	background-position: top center;
+	background-size: 100% auto;
+
+	min-height: 50vh;
+
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	padding: 160px 60px 100px 60px;
+	color: #000;
+}
+
+/* CONTENIDO PRINCIPAL */
+.hero-content {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 80px;
+	max-width: 1300px;
+	width: 100%;
+}
+
+/* TEXTO */
+.hero-text {
+	flex: 1 1 45%;
+	transform: translateX(-40px);
+	animation: fadeInUp 0.8s ease-out 0.2s forwards;
+	opacity: 0;
+}
+
+.hero-text h1 {
+	font-family: "Rubik Dirt", system-ui;
+	font-weight: 400;
+	font-size: 70px;
+	line-height: 1;
+	color: #0d1f00;
+	margin-bottom: 40px;
+}
+
+.hero-text p {
+	font-family: "Lato", sans-serif;
+	font-size: 17px;
+	color: #444;
+	line-height: 1.7;
+	max-width: 600px;
+}
+
+/* IMAGEN */
+.hero-image {
+	display: flex;
+	justify-content: flex-end;
+	align-items: center;
+	animation: fadeInUp 0.8s ease-out 0.4s forwards;
+	opacity: 0;
+}
+
+.hero-image img {
+	width: 100%;
+	max-width: 550px;
+	transform: translateX(40px);
+}
+
+/* -------------SECCION CONFLICTO REIMAGINADA--------------- */
+.conflicto-reimagined {
+  padding: 80px 20px;
+  /* Fondo blanco */
+  background-color: #fff; 
+  text-align: center;
+}
+
+.conflicto-reimagined .section-title {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 900;
+  font-style: italic;
+  font-size: 2.5rem;
+  margin-bottom: 60px;
+  letter-spacing: 1px;
+  /* Título con el color #224C03 */
+  color: var(--medium-green); 
+}
+
+.card-grid-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); 
+  grid-auto-rows: minmax(250px, auto); /* Altura compacta */
+  gap: 20px;
+  max-width: 1300px;
+  margin: 0 auto;
+}
+
+.grid-card {
+  position: relative;
+  border-radius: 12px;
+  overflow: hidden;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  text-decoration: none; 
+  color: #fff;
+  cursor: default;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  min-height: 250px; 
+}
+
+/* Reglas de hover para la animación visual */
+.grid-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2); /* Sombra más sutil en fondo blanco */
+}
+
+.card-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: transparent;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 20px;
+  transition: background 0.4s ease, backdrop-filter 0.4s ease, -webkit-backdrop-filter 0.4s ease; 
+}
+
+.grid-card:hover .card-overlay {
+  /* CAMBIO: Usando el verde vibrante anterior (rgba(10, 87, 57, 0.85)) */
+  background-color: rgba(10, 87, 57, 0.645); 
+  backdrop-filter: blur(5px); 
+  -webkit-backdrop-filter: blur(5px); 
+}
+
+.grid-card h3 {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+  text-shadow: 1px 1px 5px rgba(0,0,0,0.5);
+  color: #fff; 
+}
+
+.card-details {
+  opacity: 0;
+  max-height: 0;
+  overflow: hidden;
+  transition: opacity 0.3s ease, max-height 0.3s ease;
+}
+
+.grid-card:hover .card-details {
+  opacity: 1;
+  max-height: 200px;
+}
+
+.card-details ul {
+  list-style: none;
+  padding: 0;
+  text-align: left;
+  margin-top: 10px;
+}
+
+.card-details li {
+  font-family: "Lato", sans-serif;
+  font-size: 0.95rem;
+  margin-bottom: 5px;
+  position: relative;
+  padding-left: 15px;
+  color: var(--light-text);
+}
+
+.card-details li::before {
+  content: '▪';
+  color: #fff; 
+  position: absolute;
+  left: 0;
+  top: 0;
+}
+
+/* === RESPONSIVIDAD PARA EL GRID DE TARJETAS === */
+@media (min-width: 1025px) {
+    .card-grid-container {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (min-width: 768px) and (max-width: 1024px) {
+  .card-grid-container {
+    grid-template-columns: repeat(2, 1fr); 
+    grid-auto-rows: minmax(280px, auto); 
+  }
+}
+
+@media (max-width: 767px) {
+  .conflicto-reimagined {
+    padding: 40px 15px;
+  }
+  .conflicto-reimagined .section-title {
+    font-size: 2rem;
+    margin-bottom: 40px;
+  }
+  .card-grid-container {
+    grid-template-columns: 1fr; 
+    grid-auto-rows: minmax(200px, auto); 
+  }
+  .grid-card h3 {
+    font-size: 1.3rem;
+  }
+  .card-details li {
+    font-size: 0.85rem;
+  }
+}
+
+
+/* BANNER final (historia) */
+/* Contenedor que se extiende de borde a borde y aplica el color de fondo */
+.historia-banner-wrap {
+	/* Aquí va el color de fondo y el relleno vertical */
+	padding: 40px 0; 
+	background-color: #f3f3f3; /* Color de fondo que se extiende */
+}
+
+.historia-banner{
+	/* Este es el contenedor interno que limita el ancho y centra el contenido */
+	display:flex;
+	gap:20px;
+	align-items:center;
+	padding: 8px 20px; /* Relleno solo horizontal o mínimo */
+	max-width:1200px;
+	margin:0 auto;
+	border-radius: 12px; /* Un valor fijo, 2% es relativo y puede variar mucho */
+	background-color: #f3f3f3; /* Se mantiene para compatibilidad y para el borde redondeado */
+}
+.historia-img{ flex:1 1 40%; }
+.historia-img img{ width:100%; border-radius:8px; display:block; }
+.historia-text{ flex:1 1 60%; }
+.historia-text h2{ font-family: "Montserrat", sans-serif; font-weight:900;font-style: italic;font-size:1.4rem; margin-bottom:12px; }
+.historia-text p{ margin-bottom:18px; color:#333; }
+
+
+/* --- Estilos para el botón --- */
+.btn {
+	font-family: "Montserrat", sans-serif; 
+	background-color: var(--accent);
+	color: #fff;
+	padding: 12px 24px;
+	text-decoration: none;
+	border-radius: 6px;
+	font-weight: 700;
+	font-size: 1rem;
+	display: inline-block;
+	transition: background-color 0.2s ease, transform 0.2s ease;
+	border: none;
+	cursor: pointer;
+}
+
+.btn:hover {
+	background-color: var(--bg-dark); 
+	transform: translateY(-2px);
+}
+
+
+/* FOOTER */
+.site-footer{
+	background: var(--bg-dark);
+	color:#fff;
+	padding:24px 20px;
+	text-align:center;
+}
+.social-icon{
+	display:inline-block;
+	height:36px;
+	width:auto;
+	margin-top:10px;
+	vertical-align:middle;
+	transition: transform .18s ease;
+}
+.social-icon:hover{ transform: scale(1.08); }
+
+
+/* ===== Responsividad general ===== */
+@media (max-width: 900px) {
+	.hero-content {
+		flex-direction: column;
+		text-align: center;
+		gap: 40px; 
+		padding: 60px 20px; 
+	}
+
+	.hero-text {
+		flex: 1 1 auto;
+		transform: translateX(0); 
+	}
+
+	.hero-text h1 {
+		font-size: 2.2rem;
+	}
+
+	.hero-text p {
+		font-size: 1rem; 
+		margin: 0 auto;
+	}
+
+	.hero-image {
+		transform: translateX(0); 
+	}
+
+	.hero-image img {
+		max-width: 320px;
+		transform: translateX(0); 
+	}
+	
+	.historia-banner { /* Asegurar que el banner interno también sea columna en móvil */
+		flex-direction: column; 
+		text-align: center;
+	}
+
+	.historia-img, .historia-text{ width:100%; }
+}
+@media (max-width: 620px){
+	body{ padding-top:56px; }
+	.navbar{ padding: 0 20px; height: 56px; } 
+	.hero{ padding: 60px 20px; }
+	.historia-banner-wrap{ padding: 20px 0; } /* Menos padding vertical en móvil */
+	.historia-banner{ padding:20px 14px; } /* Más padding interno para evitar que el contenido toque los bordes */
+}

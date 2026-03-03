@@ -1,0 +1,205 @@
+/* === IMPORTS === */
+@import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Rubik+Dirt&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+/* === RESET & VARIABLES === */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root{
+  --bg-dark:#0C1D00;
+  --accent: rgb(10, 87, 57);
+  --muted:#f6f6f4;
+  --text:#222;
+}
+
+/* === BASE === */
+body{
+  font-family: "Lato", sans-serif;
+  color: var(--text);
+  background: linear-gradient(180deg, #0C1D00 10%, #eaf3ed 100%);
+  line-height: 1.5;
+  padding-top: 64px; /* espacio para navbar fija */
+}
+/*Navbar*/
+.navbar {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 900;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 64px;
+  background: var(--bg-dark);
+  display: flex;
+  align-items: center;
+  justify-content: space-between; /* separa links y logo */
+  padding: 0 60px; /* agrega margen interno */
+  z-index: 1000;
+}
+
+/* Links */
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.nav-links a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1rem;
+  transition: color 0.2s ease;
+}
+
+.nav-links a:hover {
+  color: var(--accent);
+}
+
+/* Logo */
+.nav-logo img {
+  height: 32px;
+  width: auto;
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+.nav-logo img:hover {
+  transform: scale(1.05);
+}
+
+
+/* === SECCIÓN DEL LIBRO DIGITAL === */
+.libro-section {
+  text-align: center;
+  padding: 120px 20px 100px;
+  max-width: 1100px;
+  margin: 0 auto;
+  background:  #dbdbdb42 ;
+  border-radius: 20px;
+  box-shadow: 0 0 40px rgba(0, 0, 0, 0.08);
+  position: relative;
+  overflow: hidden;
+}
+
+.libro-section::before {
+  content: "";
+  position: absolute;
+  top: -100px;
+  left: -150px;
+  width: 400px;
+  height: 400px;
+  background: rgba(255, 255, 255, 0.13);
+  border-radius: 80%;
+  filter: blur(90px);
+  z-index: 0;
+}
+
+.libro-section h1 {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 900;
+  font-style: italic;
+  font-size: 3.8rem;
+  color: rgb(255, 255, 255);
+  margin-bottom: 15px;
+  position: relative;
+  z-index: 1;
+  text-shadow: 1px 2px 8px rgba(10, 87, 57, 0.2);
+}
+
+.libro-section h2 {
+  font-family: "Lato", sans-serif;
+  font-weight: 400;
+  font-size: 1.3rem;
+  color: #bebdbd;
+  margin-bottom: 50px;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+  position: relative;
+  z-index: 1;
+  line-height: 1.6;
+}
+
+/* === CONTENEDOR DEL PDF === */
+.pdf-container {
+  width: 100%;
+  height: 600px;
+  border: 2px solid rgba(10, 87, 57, 0.3);
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+  margin-bottom: 45px;
+  position: relative;
+  z-index: 1;
+  background-color: #fff;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.pdf-container:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 40px rgba(10, 87, 57, 0.2);
+}
+
+.pdf-container iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+/* === BOTÓN DE DESCARGA === */
+.download-btn {
+  display: inline-block;
+  background: rgb(10, 87, 57);
+  color: #fff;
+  text-decoration: none;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+  padding: 16px 40px;
+  border-radius: 22px;
+  transition: all 0.3s ease;
+  position: relative;
+  z-index: 1;
+  letter-spacing: 0.5px;
+}
+
+.download-btn:hover {
+  background-color: #0c6d49;
+  transform: translateY(-3px);
+  box-shadow: 0 6px 12px rgba(10, 87, 57, 0.3);
+}
+
+
+/* FOOTER */
+.site-footer{
+  background: var(--bg-dark);
+  color:#fff;
+  padding:24px 20px;
+  text-align:center;
+}
+.social-icon{
+  display:inline-block;
+  height:36px;
+  width:auto;
+  margin-top:10px;
+  vertical-align:middle;
+  transition: transform .18s ease;
+}
+.social-icon:hover{ transform: scale(1.08); }
+
+
+/* === ANIMACIÓN DE ENTRADA === */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.libro-section h1, 
+.libro-section h2, 
+.pdf-container, 
+.download-btn {
+  animation: fadeUp 1s ease forwards;
+}

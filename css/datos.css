@@ -1,0 +1,233 @@
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+:root{
+  --bg-dark:#0C1D00;
+  --accent: rgb(10, 87, 57);
+  --muted:#f6f6f4;
+  --text:#222;
+}
+/* === BASE === */
+body{
+  font-family: "Lato", sans-serif;
+  color: var(--text);
+  background: linear-gradient(180deg, #0C1D00 10%, #eaf3ed 100%);
+  line-height: 1.5;
+  padding-top: 64px; /* espacio para navbar fija */
+}
+ /* === NAVBAR === */
+.navbar {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 900;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 64px;
+  background: var(--bg-dark);
+  display: flex;
+  align-items: center;
+  justify-content: space-between; /* separa links y logo */
+  padding: 0 60px; /* agrega margen interno */
+  z-index: 1000;
+}
+
+/* Links */
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.nav-links a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1rem;
+  transition: color 0.2s ease;
+}
+
+.nav-links a:hover {
+  color: var(--accent);
+}
+
+/* Logo */
+.nav-logo img {
+  height: 32px;
+  width: auto;
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+.nav-logo img:hover {
+  transform: scale(1.05);
+}
+
+/* BOTON */
+.btn {
+  font-family: "Montserrat", sans-serif; 
+  font-weight: 900;
+  font-style: italic;
+  display: inline-block;
+  padding: 12px 22px;
+  background-color: rgba(8,135,87,1);
+  color: #fff;
+  font-weight: 700;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  background-color: rgba(0,120,75,1);
+  transform: translateY(-2px);
+}
+.btn.small{ padding:6px 12px; font-size:0.85rem; }
+
+/* FOOTER */
+.site-footer{
+  background: var(--bg-dark);
+  color:#fff;
+  padding:24px 20px;
+  text-align:center;
+}
+.social-icon{
+  display:inline-block;
+  height:36px;
+  width:auto;
+  margin-top:10px;
+  vertical-align:middle;
+  transition: transform .18s ease;
+}
+.social-icon:hover{ transform: scale(1.08); }
+
+        /* Aplicamos la fuente Montserrat a toda la página */
+        body {
+            font-family: 'Montserrat', sans-serif;
+            /* Fondo principal: Verde Claro (E0EED7) */
+            background-color: #E0EED7; 
+        }
+        
+        /* Definimos la paleta de colores exclusiva */
+        .bg-color-darkest { background-color: #0C1D00; }
+        .bg-color-dark { background-color: #1A3E00; }
+        .bg-color-light { background-color: #E0EED7; }
+        .bg-color-white { background-color: #FFFFFF; }
+        .text-color-darkest { color: #0C1D00; }
+        .text-color-dark { color: #1A3E00; }
+        .text-color-black { color: #000000; }
+        .text-color-white { color: #FFFFFF; } /* Añadido para los títulos */
+
+        /* Colores para Iconos (usando placeholders de imagen) */
+        /* Utilizamos la misma lógica de diferenciación de colores para que haya variedad visual, aunque sean imágenes. */
+        .text-metric-1 { color: #1A3E00; } /* Hechos */
+        .text-metric-2 { color: #000000; } /* Víctimas */
+        .text-metric-3 { color: #0C1D00; } /* Bajas en Combate */
+        .text-metric-4 { color: #1A3E00; } /* Víctimas Fatales */
+        .text-metric-5 { color: #000000; } /* Muertes en el Conflicto Armado */
+
+        /* Estilos para las tarjetas del dashboard */
+        .dashboard-card {
+            background-color: #FFFFFF;
+            border-radius: 0.75rem;
+            padding: 1.5rem;
+            box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+            transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+            min-height: 250px; /* Asegura altura mínima para el contenido */
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .dashboard-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 12px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.05);
+        }
+        
+        /* Estilo para la barra de progreso de los gráficos de barras horizontales */
+        .progress-bar-container {
+            background-color: #E0EED7; /* Verde Claro (fondo de barra) */
+            border-radius: 0.5rem;
+            overflow: hidden;
+            height: 0.8rem;
+        }
+
+        .progress-bar-place {
+            background-color: #1A3E00; /* Verde Oscuro (color de avance) */
+            height: 100%;
+            border-radius: 0.5rem 0 0 0.5rem;
+        }
+        
+        /* Estilos específicos para la tabla de métricas clave */
+        .key-metrics-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+            text-align: center;
+            padding-bottom: 1rem;
+            border-bottom: 1px solid #E0EED7;
+        }
+        .key-metrics-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+        .key-metrics-item.full-width {
+            grid-column: span 2;
+            padding-top: 1rem;
+        }
+        .key-metric-number {
+             font-size: 2.25rem; /* text-4xl */
+             line-height: 1;
+             font-weight: 700; /* font-bold */
+        }
+        .key-metric-title {
+            font-size: 0.875rem; /* text-sm */
+            font-weight: 500;
+            color: #1A3E00;
+            margin-top: 0.25rem;
+        }
+        .icon-placeholder {
+            width: 48px; 
+            height: 48px;
+            object-fit: contain;
+            filter: opacity(0.8) drop-shadow(0 0 0 currentColor); /* Para que el color del texto afecte el PNG */
+            margin: 0 auto 0.5rem;
+        }
+        
+        /* Estilo para la leyenda personalizada del gráfico de Dona (Card 4) */
+        .custom-legend {
+            list-style: none;
+            padding: 0;
+            margin-top: auto; /* Empuja la leyenda al final */
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 0.75rem 1.5rem;
+            font-size: 0.875rem;
+        }
+        .custom-legend li {
+            display: flex;
+            align-items: center;
+            font-weight: 500;
+            color: #000000;
+        }
+        .custom-legend li span {
+            display: inline-block;
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            margin-right: 8px;
+        }
+
+        /* Estilo específico para los encabezados de las tarjetas */
+        .card-header-title {
+            background-color: #1A3E00; /* Verde Oscuro */
+            color: #FFFFFF; /* Texto Blanco */
+            padding: 0.75rem 1.5rem; /* Ajuste de padding */
+            margin: -1.5rem -1.5rem 1.5rem -1.5rem; /* Elimina márgenes de la tarjeta */
+            border-top-left-radius: 0.75rem;
+            border-top-right-radius: 0.75rem;
+            text-align: center;
+            font-size: 1.125rem; /* text-lg */
+            font-weight: 600; /* font-semibold */
+        }
